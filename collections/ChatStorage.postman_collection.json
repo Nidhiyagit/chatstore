@@ -1,0 +1,225 @@
+{
+	"info": {
+		"_postman_id": "7661b0c1-d24e-4a10-8ec5-f7f2dad39abd",
+		"name": "ChatStorage",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47194385",
+		"_collection_link": "https://research-technologist-22134189-6620365.postman.co/workspace/Nidhiya-Chiramel's-Workspace~0fd1eb08-13f7-4208-8475-0010a1479d1e/collection/47194385-7661b0c1-d24e-4a10-8ec5-f7f2dad39abd?action=share&source=collection_link&creator=47194385"
+	},
+	"item": [
+		{
+			"name": "savesession",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "X-API-KEY",
+						"value": "nidhiyakey",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"userId\": \"u2\",\r\n  \"title\": \"Second Chat Session\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/sessions",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"sessions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "getSession",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "x-api-key",
+						"value": "nidhiyakey",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8080/api/sessions?userId=u2&page=0&size=10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"sessions"
+					],
+					"query": [
+						{
+							"key": "userId",
+							"value": "u2"
+						},
+						{
+							"key": "page",
+							"value": "0"
+						},
+						{
+							"key": "size",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "renametitle",
+			"request": {
+				"method": "PATCH",
+				"header": [
+					{
+						"key": "x-api-key",
+						"value": "nidhiyakey",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"Renamed Chat Session 1 to chatsession final\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/sessions/3/title?userId=u1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"sessions",
+						"3",
+						"title"
+					],
+					"query": [
+						{
+							"key": "userId",
+							"value": "u1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "markfavorite",
+			"request": {
+				"method": "PATCH",
+				"header": [
+					{
+						"key": "x-api-key",
+						"value": "nidhiyakey",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"favorite\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/sessions/3/favorite?userId=u1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"sessions",
+						"3",
+						"favorite"
+					],
+					"query": [
+						{
+							"key": "userId",
+							"value": "u1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "addchatmessage",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"sender\": \"USER\",\r\n  \"content\": \"Hi assistant!\",\r\n  \"context\": \"This is for ENBD Bank\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/sessions/3/messages?userId=u1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"sessions",
+						"3",
+						"messages"
+					],
+					"query": [
+						{
+							"key": "userId",
+							"value": "u1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "listmessages",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

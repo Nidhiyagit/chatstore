@@ -1,0 +1,15 @@
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\config\OpenApiConfig.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\web\dto\CreateMessageRequest.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\web\dto\FavoriteRequest.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\repository\ChatMessageRepository.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\web\dto\CreateSessionRequest.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\domain\ChatMessage.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\web\GlobalExceptionHandler.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\config\WebConfig.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\repository\ChatSessionRepository.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\service\ChatService.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\web\ChatController.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\security\ApiKeyAndRateLimitFilter.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\web\dto\RenameSessionRequest.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\domain\ChatSession.java
+C:\Medas_Projects\chatstore\chatstore-java8-mysql\src\main\java\com\nidhiya\chatstore\ChatStoreApplication.java

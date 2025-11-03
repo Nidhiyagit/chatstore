@@ -1,0 +1,37 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:mysql://122.165.243.117:3307/chat?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:medteam2013}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        jdbc:
+          lob:
+            non_contextual_creation: true
+  jackson:
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: false
+
+server:
+  port: ${PORT:8080}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+security:
+  apiKey: ${API_KEY:nidhiyakey}
+
+ratelimit:
+  capacity: ${RATE_CAPACITY:100}
+  refillPerMinute: ${RATE_REFILL_PER_MINUTE:100}
+
+cors:
+  allowedOrigins: ${ALLOWED_ORIGINS:*}

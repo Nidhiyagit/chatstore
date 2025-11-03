@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.nidhiya.chatstore.ChatServiceTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.366 s - in com.nidhiya.chatstore.ChatServiceTests
